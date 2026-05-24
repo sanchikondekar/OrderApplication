@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?><resources>
+
+    <style name="TabButtonSelected" parent="Widget.AppCompat.Button">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginEnd">8dp</item>
+        <item name="android:background">@drawable/tab_selected_bg</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:paddingHorizontal">20dp</item>
+        <item name="android:paddingVertical">8dp</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+
+    <style name="TabButtonUnselected" parent="Widget.AppCompat.Button">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginEnd">8dp</item>
+        <item name="android:background">@drawable/tab_unselected_bg</item>
+        <item name="android:textColor">@color/black</item>
+        <item name="android:paddingHorizontal">20dp</item>
+        <item name="android:paddingVertical">8dp</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+
+</resources>

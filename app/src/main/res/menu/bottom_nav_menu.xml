@@ -1,0 +1,14 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/nav_home"
+        android:title="Home"
+        android:icon="@drawable/outline_add_home_24" />
+    <item android:id="@+id/nav_orders"
+        android:title="Orders"
+        android:icon="@drawable/outline_checklist_24" />
+    <item android:id="@+id/nav_cart"
+        android:title="Cart"
+        android:icon="@drawable/outline_add_shopping_cart_24" />
+    <item android:id="@+id/nav_profile"
+        android:title="Profile"
+        android:icon="@drawable/outline_contacts_product_24" />
+</menu>
